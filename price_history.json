@@ -86,17 +86,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10001228-mp001/",
-        "price": 35.96,
-        "original_price": 44.95,
+        "price": 44.95,
+        "original_price": null,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 35.96,
+      "price": 44.95,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10001228-mp001/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 35.96,
@@ -166,6 +166,13 @@
         "store": "bjornborg",
         "price": 35.96,
         "original_price": 44.95,
+        "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 44.95,
+        "original_price": null,
         "available": true
       }
     ]
@@ -257,17 +264,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005071-mp001/",
-        "price": 22.48,
+        "price": 35.96,
         "original_price": 44.95,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 22.48,
+      "price": 35.96,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005071-mp001/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 22.48,
@@ -343,6 +350,13 @@
         "date": "2026-11-24",
         "store": "bjornborg",
         "price": 22.48,
+        "original_price": 44.95,
+        "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 35.96,
         "original_price": 44.95,
         "available": true
       }
@@ -456,17 +470,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005412-mp001/",
-        "price": 22.48,
+        "price": 35.96,
         "original_price": 44.95,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 22.48,
+      "price": 35.96,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005412-mp001/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 22.48,
@@ -542,6 +556,13 @@
         "date": "2026-11-24",
         "store": "bjornborg",
         "price": 22.48,
+        "original_price": 44.95,
+        "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 35.96,
         "original_price": 44.95,
         "available": true
       }
@@ -634,17 +655,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/centre-crew-9999-1431-bl183/",
-        "price": 34.98,
+        "price": 55.96,
         "original_price": 69.95,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 34.98,
+      "price": 55.96,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/centre-crew-9999-1431-bl183/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 34.98,
@@ -736,6 +757,13 @@
         "price": 34.98,
         "original_price": 69.95,
         "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 55.96,
+        "original_price": 69.95,
+        "available": true
       }
     ]
   },
@@ -744,7 +772,7 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/centre-crew-9999-1431-90741/",
-        "price": 34.98,
+        "price": 55.96,
         "original_price": 69.95,
         "available": false,
         "error": null
@@ -846,6 +874,13 @@
         "price": 34.98,
         "original_price": 69.95,
         "available": false
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 55.96,
+        "original_price": 69.95,
+        "available": false
       }
     ]
   },
@@ -915,17 +950,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005576-mp002/",
-        "price": 35.96,
-        "original_price": 44.95,
+        "price": 44.95,
+        "original_price": null,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 35.96,
+      "price": 44.95,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005576-mp002/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 35.96,
@@ -960,6 +995,13 @@
         "store": "bjornborg",
         "price": 35.96,
         "original_price": 44.95,
+        "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 44.95,
+        "original_price": null,
         "available": true
       }
     ]
@@ -2039,17 +2081,17 @@
     "stores": {
       "bjornborg": {
         "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005576-mp003/",
-        "price": 35.96,
-        "original_price": 44.95,
+        "price": 44.95,
+        "original_price": null,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 35.96,
+      "price": 44.95,
       "store": "bjornborg",
       "url": "https://www.bjornborg.com/fi/essential-socks-10-pack-10005576-mp003/",
-      "date": "2026-11-24"
+      "date": "2026-12-02"
     },
     "all_time_lowest": {
       "price": 35.96,
@@ -2070,6 +2112,13 @@
         "store": "bjornborg",
         "price": 35.96,
         "original_price": 44.95,
+        "available": true
+      },
+      {
+        "date": "2026-12-02",
+        "store": "bjornborg",
+        "price": 44.95,
+        "original_price": null,
         "available": true
       }
     ]
