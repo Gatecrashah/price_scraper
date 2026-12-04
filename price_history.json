@@ -1011,17 +1011,17 @@
     "stores": {
       "fitnesstukku": {
         "url": "https://www.fitnesstukku.fi/whey-80-heraproteiini-4-kg/5854R.html",
-        "price": 125.9,
+        "price": 126.25,
         "original_price": null,
         "available": true,
         "error": null
       }
     },
     "current_lowest": {
-      "price": 125.9,
+      "price": 126.25,
       "store": "fitnesstukku",
       "url": "https://www.fitnesstukku.fi/whey-80-heraproteiini-4-kg/5854R.html",
-      "date": "2026-11-17"
+      "date": "2026-12-04"
     },
     "all_time_lowest": {
       "price": 79.9,
@@ -1167,6 +1167,13 @@
         "date": "2026-11-17",
         "store": "fitnesstukku",
         "price": 125.9,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "date": "2026-12-04",
+        "store": "fitnesstukku",
+        "price": 126.25,
         "original_price": null,
         "available": true
       }
